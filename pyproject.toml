@@ -1,0 +1,10 @@
+[project]
+name = "tokest"
+version = "0.1.0"
+description = "Estimate token counts with pluggable heuristics."
+authors = [{ name = "Claire Reed" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tokest = "tokest.cli:main"
